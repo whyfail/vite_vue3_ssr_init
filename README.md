@@ -37,14 +37,14 @@
 
 ## 🚀 技术栈
 
-- **SSR 框架**：Nuxt 4.6.4
-- **前端框架**：Vue 3.5.45
+- **SSR 框架**：Nuxt 4.7.1
+- **前端框架**：Vue 3.5.46
 - **开发语言**：TypeScript 6.0.3
 - **状态管理**：Pinia 4.1.0 + @pinia/nuxt 1.0.3
 - **UI 组件库**：shadcn-vue + reka-ui
 - **样式方案**：Tailwind CSS 4.3.5 + Sass
-- **图标方案**：Heroicons + @lucide/vue 1.73.0
-- **代码规范**：Oxlint 1.94.0 + ESLint 10.15.0 + oxfmt 0.79.0
+- **图标方案**：Heroicons + @lucide/vue 1.86.0
+- **代码规范**：Oxlint 1.96.0 + ESLint 10.16.0 + oxfmt 0.81.0
 - **提交规范**：simple-git-hooks + lint-staged + commitlint
 - **API 封装**：Axios 1.21.1
 - **测试体系**：Vitest + Testing Library Vue + Playwright + MSW + jest-axe
@@ -82,8 +82,9 @@ pnpm preview
 ## 依赖升级兼容说明
 
 - Node.js 下限与 Nuxt/jsdom 的运行要求对齐为 24.15.0；CI 同时验证该最低版本与最新 24.x。
-- Nuxt 4.6 使用新版 CLI；服务端仍由 Nitro 构建，直接使用的 `h3` 保持与现有 Nitro API 一致的 1.x 版本。
-- TypeScript 保持 6.0.3，与当前类型检查及 ESLint parser 的支持范围一致。
+- Nuxt 4.7 使用新版 CLI；服务端仍由 Nitro 2.14 构建，直接使用的 `h3` 保持与 Nitro API 一致的 1.x 版本（h3 2.x 与 Nitro 依赖的 1.x 不兼容）。
+- TypeScript 保持 6.0.3：TypeScript 7.0 暂不提供编程式 API，`vue-tsc`/Volar 仍需 TypeScript 6 API。
+- `@types/node` 保持在 24.x，与 Node.js 24 LTS 运行时基线一致。
 
 ## 推荐后端模板
 
